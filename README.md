@@ -1,2 +1,0 @@
-# Somon-tj
-Somon tj
